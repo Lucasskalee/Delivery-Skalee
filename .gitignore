@@ -39,3 +39,5 @@ Thumbs.db
 # Temporary references
 .toolkit-reference/
 .design-reference/
+
+.vercel
