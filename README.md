@@ -2,6 +2,29 @@
 
 Plataforma web mobile-first de gestão de pedidos e entregas construída com **React 19**, **Vite** e **TypeScript**, configurada com a engenharia de harness do **Vibe Coding Toolkit** adaptada nativamente ao **Google Antigravity**.
 
+![Skalee Delivery](docs/imagens/capa.webp)
+
+## Apresentação
+
+**O aplicativo do cliente** — cardápio mobile-first, carrinho e acompanhamento do pedido em tempo real:
+
+![Aplicativo Skalee Delivery](docs/imagens/app.webp)
+
+**O painel da operação** — pedidos por status, do novo ao entregue, para a equipe da loja e os entregadores:
+
+![Painel de gestão de pedidos](docs/imagens/painel.webp)
+
+## Integrações (em breve)
+
+O Skalee Delivery nasceu como a plataforma própria da loja, sem depender das comissões dos marketplaces. O próximo passo do roadmap é centralizar também os canais externos no mesmo painel:
+
+![Integrações planejadas](docs/imagens/integracoes.webp)
+
+- **iFood** — recebimento de pedidos do marketplace direto na fila da operação *(planejado)*
+- **Rappi** — idem, para lojas que vendem em mais de um canal *(planejado)*
+- **Uber Eats / 99Food** — centralização dos pedidos em um único quadro de status *(planejado)*
+- **WhatsApp** — pedidos e avisos de status pelo canal que o cliente já usa *(planejado)*
+
 ## Comandos Principais
 
 ```bash
